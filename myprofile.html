@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rayi Afgan Z</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family:Inter,sans-serif;
+ scroll-behavior:smooth;
+}
+
+body{
+ background:#0b1020;
+ color:white;
+ overflow-x:hidden;
+}
+
+/* animated background */
+body::before{
+ content:"";
+ position:fixed;
+ inset:0;
+ background:linear-gradient(-45deg,#020617,#111827,#1d4ed8,#0f172a);
+ background-size:400% 400%;
+ animation:bg 15s infinite ease;
+ z-index:-10;
+}
+
+@keyframes bg{
+ 0%{background-position:0% 50%}
+ 50%{background-position:100% 50%}
+ 100%{background-position:0% 50%}
+}
+
+/* navbar */
+nav{
+ position:fixed;
+ top:0;
+ width:100%;
+ padding:20px 8%;
+ display:flex;
+ justify-content:space-between;
+ backdrop-filter:blur(10px);
+ background:rgba(255,255,255,.04);
+ border-bottom:1px solid rgba(255,255,255,.06);
+}
+
+nav a{
+ color:#cbd5e1;
+ text-decoration:none;
+ margin-left:20px;
+}
+
+/* hero */
+.hero{
+ min-height:100vh;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:120px 8%;
+ gap:60px;
+}
+
+.left{flex:1;}
+
+.left h1{
+ font-size:72px;
+ margin:10px 0;
+}
+
+.small{
+ color:#38bdf8;
+}
+
+.desc{
+ color:#94a3b8;
+ font-size:20px;
+ margin-top:20px;
+ line-height:1.7;
+}
+
+.btn{
+ display:inline-block;
+ margin-top:30px;
+ padding:14px 26px;
+ border-radius:12px;
+ background:#2563eb;
+ color:white;
+ text-decoration:none;
+}
+
+/* profile */
+.right{
+ flex:1;
+ display:flex;
+ justify-content:center;
+}
+
+.card{
+ width:350px;
+ height:420px;
+ padding:14px;
+ border-radius:28px;
+ background:rgba(255,255,255,.06);
+ backdrop-filter:blur(16px);
+ box-shadow:0 0 30px rgba(59,130,246,.3);
+ animation:float 4s infinite ease-in-out;
+}
+
+@keyframes float{
+ 0%{transform:translateY(0)}
+ 50%{transform:translateY(-12px)}
+ 100%{transform:translateY(0)}
+}
+
+.card img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ border-radius:22px;
+}
+
+/* sections */
+section{
+ padding:90px 8%;
+}
+
+.title{
+ font-size:42px;
+ margin-bottom:25px;
+}
+
+.glass{
+ padding:30px;
+ border-radius:24px;
+ background:rgba(255,255,255,.05);
+ backdrop-filter:blur(16px);
+ line-height:1.8;
+}
+
+/* interests */
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+}
+
+.box{
+ padding:24px;
+ border-radius:20px;
+ background:rgba(255,255,255,.04);
+ transition:.3s;
+}
+
+.box:hover{
+ transform:translateY(-6px);
+}
+
+/* social */
+.social{
+ margin-top:20px;
+ display:flex;
+ gap:15px;
+ flex-wrap:wrap;
+}
+
+.social a{
+ text-decoration:none;
+ color:white;
+ padding:14px 22px;
+ border-radius:12px;
+ background:rgba(255,255,255,.07);
+}
+
+footer{
+ padding:40px;
+ text-align:center;
+ color:#94a3b8;
+}
+
+@media(max-width:900px){
+ .hero{
+  flex-direction:column-reverse;
+  text-align:center;
+ }
+ .left h1{
+  font-size:48px;
+ }
+ .card{
+  width:280px;
+  height:340px;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Rayi Afgan Z</h2>
+
+<div>
+<a href="#about">About</a>
+<a href="#social">Social</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+
+<div class="left">
+
+<p class="small">Hello, I'm</p>
+
+<h1>Rayi Afgan Z</h1>
+
+<p class="desc">
+A passionate student who loves technology, adventure, and personal growth.
+</p>
+
+<a href="#about" class="btn">Explore</a>
+
+</div>
+
+<div class="right">
+
+<div class="card">
+
+<!-- upload foto dengan nama profile.jpg -->
+<img src="profile.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="glass">
+I enjoy learning new things, exploring the digital world, challenging myself, and continuously improving to become the best version of myself.
+</div>
+
+</section>
+
+
+<section>
+
+<h2 class="title">Interests</h2>
+
+<div class="grid">
+
+<div class="box">
+<h3>🎮 Gaming</h3>
+<p>I enjoy gaming and strategy challenges.</p>
+</div>
+
+<div class="box">
+<h3>⛰ Hiking</h3>
+<p>Exploring nature and outdoor adventures.</p>
+</div>
+
+<div class="box">
+<h3>🎵 Favorite Song</h3>
+<p>About You — The 1975</p>
+</div>
+
+<div class="box">
+<h3>🎬 Favorite Movie</h3>
+<p>Cars Series</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="social">
+
+<h2 class="title">Follow My Journey</h2>
+
+<div class="glass">
+
+<div class="social">
+
+<a href="https://www.instagram.com/afganzett">Instagram</a>
+
+<a href="https://www.tiktok.com/@afganzettt">TikTok</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="glass">
+
+<h3>✉️ Email</h3>
+<p style="margin-top:10px;">
+rayiafganzakariya09@gmail.com
+</p>
+
+<br><br>
+
+<h3>💬 WhatsApp</h3>
+<p style="margin-top:10px;">
+0823-2833-3606
+</p>
+
+<br><br>
+
+<div class="social">
+
+<a href="mailto:rayiafganzakariya09@gmail.com">
+Send Email
+</a>
+
+<a href="https://wa.me/6282328333606">
+WhatsApp
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+©️ 2025 Rayi Afgan Z
+</footer>
+
+</body>
+</html>
